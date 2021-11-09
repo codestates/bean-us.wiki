@@ -49,7 +49,7 @@
       <li>Position: Front-End </li>
       <li>Stack: React, Node.js, Sequelize, MySql, Styled-component, jsonwebtoken </li>
       <li>
-        Contributions: Fullstack 
+        Contributions: Front-End 
         <ul>
           <li>
             Basic
