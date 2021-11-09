@@ -1,3 +1,3 @@
 # API Documents
 
-https://fuzzy-leader-35a.notion.site/REST-API-1bcec5d98fbd4314a14019e32deb66c6
+https://nifty-carnation-63d.notion.site/bean-us-REST-API-5a4771b4653b4999badcaffb46e1fad4
