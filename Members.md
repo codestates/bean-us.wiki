@@ -45,7 +45,7 @@
   <summary><b>송하경</b></summary>
   <div marktype="1">
     <ul>
-      <li>GithubId: Je-chan</li>
+      <li>GithubId: song-code21</li>
       <li>Position: Front-End </li>
       <li>Stack: React, Node.js, Sequelize, MySql, Styled-component, jsonwebtoken </li>
       <li>
