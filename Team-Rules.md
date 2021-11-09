@@ -134,7 +134,7 @@ ex) Github 소셜 로그인 기능이 필요합니다.
 |:---:|:---:|:---:|
 |main|main|배포를 위한 브랜치. 실제 Production|
 |dev|dev|production 전 기본 브랜치|
-|feature| feature/디렉토리명/기능명 | dev에 병합 |
+|feature| feature/[클라이언트: c, 서버: s, 데이터베이스: d + '본인 id값']/기능명 | PR로 dev에 병합 |
 |hotfix|hotfix/이슈번호|main에 병합|
     
 
