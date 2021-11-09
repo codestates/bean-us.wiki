@@ -127,9 +127,9 @@
   <summary><b>최재원</b></summary>
   <div marktype="1">
     <ul>
-      <li>GithubId: Je-chan</li>
-      <li>Position: Front-End </li>
-      <li>Stack: React, Node.js, Sequelize, MySql, Styled-component, jsonwebtoken </li>
+      <li>GithubId: jortier</li>
+      <li>Position: Back-End </li>
+      <li>Stack: Node.js, Sequelize, MySql </li>
       <li>
         Contributions: Fullstack 
         <ul>
