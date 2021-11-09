@@ -86,11 +86,11 @@
   <summary><b>임예지</b></summary>
   <div marktype="1">
     <ul>
-      <li>GithubId: Je-chan</li>
+      <li>GithubId: lim1313</li>
       <li>Position: Front-End </li>
-      <li>Stack: React, Node.js, Sequelize, MySql, Styled-component, jsonwebtoken </li>
+      <li>Stack: React, Styled-component, Axios</li>
       <li>
-        Contributions: Fullstack 
+        Contributions: Front-End 
         <ul>
           <li>
             Basic
