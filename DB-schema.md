@@ -1,3 +1,3 @@
 # DB Schema
 
-https://dbdiagram.io/d/6187f10bd5d522682dfc48bb
+https://dbdiagram.io/d/619251de02cf5d186b567b7a
