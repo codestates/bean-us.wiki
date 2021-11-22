@@ -128,7 +128,7 @@
       <li>Position: Back-End </li>
       <li>Stack: Node.js, Sequelize, MySql </li>
       <li>
-        Contributions: Fullstack 
+        Contributions: Back-End
         <ul>
           <li>
             Basic
@@ -139,15 +139,7 @@
             <ul>
           </li>
           <li>
-            Front
-            <ul>
-              <li>contribution1</li>
-              <li>contribution2</li>
-              <li>contribution3</li>
-            <ul>
-          </li>
-          <li>
-            Front
+            Back
             <ul>
               <li>contribution1</li>
               <li>contribution2</li>
