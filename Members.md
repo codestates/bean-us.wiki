@@ -133,17 +133,16 @@
           <li>
             Basic
             <ul>
-              <li>contribution1</li>
-              <li>contribution2</li>
-              <li>contribution3</li>
+              <li>Database Schema 작성</li>
+              <li>System Architecture 작성</li>
             <ul>
           </li>
           <li>
             Back
             <ul>
-              <li>contribution1</li>
-              <li>contribution2</li>
-              <li>contribution3</li>
+              <li>post 페이지, beans 페이지에 필요한 REST API 구현</li>
+              <li>Multer와 AWS-SDK를 이용해 AWS S3에 파일 업로드 구현</li>
+              <li>AWS를 이용하여 https 배포 (EC2, S3, RDS, Route53, ACM, CloudFront)</li>
             <ul>
           </li>
         </ul>
